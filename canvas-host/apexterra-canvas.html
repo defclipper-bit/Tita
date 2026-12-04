@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ApexTerra Canvas Host</title>
+  <style>
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0E1726; color: #F8F5EE; font: 15px/1.5 system-ui, sans-serif; }
+    main { max-width: 480px; padding: 24px; text-align: center; }
+    h1 { font-size: 22px; margin: 0 0 8px; }
+    p { color: #94A3B8; margin: 0; }
+  </style>
+</head>
+<body>
+  <!--
+    ApexTerra Canvas host (scaffold).
+    Paste this file into a Gemini Canvas. It runs inside the user's own Canvas and
+    calls the Gemini API with the user's own account. The image queue, the
+    data-ax="..." automation contract and the axText / axAudio / axRefs / axRaw
+    postMessage bridges are implemented in a later issue. Capability flags
+    (data-ax-text="1", ...) are only set on <html> once each bridge exists.
+  -->
+  <main>
+    <h1>ApexTerra Canvas Host</h1>
+    <p>Placeholder. Keep this tab open; the ApexTerra extension will connect to it once the bridge ships.</p>
+  </main>
+  <script>
+    (() => {
+      // Gemini Canvas injects credentials at runtime through this empty value. Never change it.
+      const apiKey = "";
+      void apiKey;
+    })();
+  </script>
+</body>
+</html>

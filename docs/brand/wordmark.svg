@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 128" role="img" aria-label="ApexTerra">
+  <rect width="128" height="128" rx="28" fill="#0E1726"/>
+  <polygon points="14,100 50,50 86,100" fill="#2CC5B4"/>
+  <polygon points="40,100 76,28 112,100" fill="#F8F5EE"/>
+  <polygon points="64,52 76,28 88,52 80,46 72,54" fill="#FF6B2C"/>
+  <circle cx="76" cy="20" r="5" fill="#FF6B2C"/>
+  <text x="150" y="84" font-family="'Space Grotesk', system-ui, sans-serif" font-size="56" font-weight="700" letter-spacing="-1" fill="#0E1726">Apex<tspan fill="#FF6B2C">Terra</tspan></text>
+</svg>

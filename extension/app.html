@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ApexTerra</title>
+  <link rel="icon" href="icons/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="app.css">
+  <script src="lib/boot-guard.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header class="ax-header">
+    <img class="ax-logo" src="icons/logo.svg" alt="" width="28" height="28">
+    <span class="ax-wordmark">ApexTerra</span>
+    <button id="axOpenTab" class="ax-btn ax-btn--ghost" type="button" title="Open in a full tab">Open in tab</button>
+  </header>
+
+  <main class="ax-main">
+    <section class="ax-empty" aria-live="polite">
+      <h1>Base camp is set.</h1>
+      <p>Drop an idea and ApexTerra will map the route: script, voice sync, scene images, then a finished MP4.</p>
+      <p class="ax-muted">This is an early scaffold. The 4-step workflow lands in upcoming releases.</p>
+      <div class="ax-actions">
+        <button id="axOpenStudio" class="ax-btn ax-btn--primary" type="button">Open animation studio</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ax-footer">
+    <span>Free &amp; open source. Your projects stay in this browser.</span>
+    <span id="axVersion" class="ax-mono"></span>
+  </footer>
+</body>
+</html>
