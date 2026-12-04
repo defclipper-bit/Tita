@@ -1,0 +1,14 @@
+{
+  "name": "apexterra",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Free, local-first Chrome extension for creating videos with your own Gemini Canvas.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
